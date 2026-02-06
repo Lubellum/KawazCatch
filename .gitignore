@@ -1,0 +1,12 @@
+# Visual Studio の一時ファイル
+.vs/
+Debug/
+Release/
+*.pch
+*.ipch
+*.sdf
+*.opensdf
+
+# Cocos2d-x のビルド成果物
+bin/
+obj/

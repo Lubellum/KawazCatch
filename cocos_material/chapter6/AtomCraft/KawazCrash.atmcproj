@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Orca XML File Format -->
+<OrcaTrees OriginalFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash.atmcproj" ObjectTypeExpression="Full" BinaryEncodingType="Base64" FileVersion="3" FileRevision="0">
+  <OrcaTree OrcaName="(no name)">
+    <Orca OrcaName="CRI Atom Craft" OrcaType="CriMw.CriGears.Core.OrcaObject">
+      <Orca OrcaName="KawazCrash" OoUniqId="508c46aa-7f29-4391-b172-0df8bc4e2a4c" ProjectFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash.atmcproj" BuildRootPath="" VersionInfo="Ver.1.32.00" MaterialRootPath="Materials" RecentProjectPaths="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash.atmcproj,//vmware-host/Shared Folders/Desktop/KawazCrash/atomproj/cookie/KawazCrash.atmcproj" CurrentTargetConfig="/CRI Atom Craft/KawazCrash/全体設定/ターゲットコンフィグ/Public" CurrentPreviewTargetConfig="/CRI Atom Craft/KawazCrash/全体設定/ターゲットコンフィグ/Public" CurrentLanguageSetting="/CRI Atom Craft/KawazCrash/全体設定/言語設定/Default" UnityInfoOutputFlag="False" MakeInGameAcbFlag="False" AcbInfoFileOutputFlag="False" AcfOutputFlag="True" PostProcessOutputAcbPath="C:/Users/giginet/Documents/CriAtomCraft/" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoProject">
+        <Orca OrcaName="全体設定" OoUniqId="9a82ab32-d23c-4d6c-bde3-5ccfab1c5841" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoGlobalFolder">
+          <Orca OrcaName="グローバルAISAC" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoGlobalAisacFolder" />
+          <Orca OrcaName="AISACコントロール" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControlFolder">
+            <Orca OrcaName="Any" ControlId="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="Distance" ControlId="1" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl02" ControlId="2" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl03" ControlId="3" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl04" ControlId="4" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl05" ControlId="5" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl06" ControlId="6" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl07" ControlId="7" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl08" ControlId="8" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl09" ControlId="9" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl10" ControlId="10" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl11" ControlId="11" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl12" ControlId="12" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl13" ControlId="13" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl14" ControlId="14" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+            <Orca OrcaName="AisacControl15" ControlId="15" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoAisacControl" />
+          </Orca>
+          <Orca OrcaName="ターゲットコンフィグ" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoTargetConfigFolder">
+            <Orca OrcaName="Public" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoTargetConfigPublic" />
+          </Orca>
+          <Orca OrcaName="言語設定" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSettingFolder">
+            <Orca OrcaName="Default" ReplaceFolderName="" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="English" ReplaceFolderName="en" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="French" ReplaceFolderName="fr" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="German" ReplaceFolderName="de" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="Japanese" ReplaceFolderName="ja" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="Korean" ReplaceFolderName="ko" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="Spanish" ReplaceFolderName="es" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+            <Orca OrcaName="Italian" ReplaceFolderName="it" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoLanguageSetting" />
+          </Orca>
+          <Orca OrcaName="カテゴリ" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCategoryFolder">
+            <Orca OrcaName="CategoryGroup_0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCategoryGroup">
+              <Orca OrcaName="Category_0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCategory" />
+            </Orca>
+          </Orca>
+          <Orca OrcaName="REACT" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoReactFolder" />
+          <Orca OrcaName="ボイスリミットグループ" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoVoiceLimitGroupFolder">
+            <Orca OrcaName="VoiceLimitGroup_0" VoiceLimitNum="1" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoVoiceLimitGroup" />
+          </Orca>
+          <Orca OrcaName="ゲーム変数" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoGameVariableFolder">
+            <Orca OrcaName="Default" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoGameVariable" />
+            <Orca OrcaName="ChainCount" VariableId="1" Comment="チェイン音を鳴らすための変数です。0.125刻みで8段階あります" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoGameVariable" />
+          </Orca>
+          <Orca OrcaName="DSPバス設定" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspSettingFolder">
+            <Orca OrcaName="DspBusSetting_0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspSetting">
+              <Orca OrcaName="BUS0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS1" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus">
+                <Orca OrcaName="BusSendToBUS0" BusSend="/CRI Atom Craft/KawazCrash/全体設定/DSPバス設定/DspBusSetting_0/BUS0" BusSendType="PostPan" BusSendLevel="1" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBusLink" />
+                <Orca OrcaName="Reverb" ConfigMaxRoomSize="50" RoomSize="10" ConfigMaxPreDelay="1000" PreDelay="20" ReverbTime="2000" CofLow="0" CofHi="8000" ConfigMode="Surround" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspFxReverb" />
+              </Orca>
+              <Orca OrcaName="BUS2" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS3" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS4" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS5" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS6" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+              <Orca OrcaName="BUS7" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoDspBus" />
+            </Orca>
+          </Orca>
+          <Orca OrcaName="ブックマーク" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoBookMarkFolder" />
+        </Orca>
+        <Orca OrcaName="ユーザ" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoUserFolder">
+          <Orca OrcaName="マテリアルルートフォルダ" LoopInterpretation="UseAllMarkers" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveformFolder">
+            <Orca OrcaName="intro.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/intro.wav" SourceFileSize="2647840" Channels="2" SamplingRate="44100" SampleFrames="661500" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_intro_Enc_44100_2ch_Public_04ec45df2811ca1638d5f136f5a742dc.adx" EncodeFileSize="744250" LastLoadSrcFileTimeStamp="2014/07/18 20:16:26" WaveImageCacheWriteTime="2014/07/18 20:16:26" ResamplingRate="44100" ReloopEnd="661500" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="loop.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/loop.wav" SourceFileSize="9593588" Channels="2" SamplingRate="44100" SampleFrames="2397937" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_loop_Enc_44100_2ch_Public_491cd779994f9f5052a545a82a8b7265.adx" EncodeFileSize="2697754" AwbId="1" LastLoadSrcFileTimeStamp="2014/07/18 20:16:58" WaveImageCacheWriteTime="2014/07/18 20:16:58" ResamplingRate="44100" ReloopEnd="2397937" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_4.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_4.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_4_Enc_44100_2ch_Public_1d59a618be780c8bc93312eb20e1029e.adx" EncodeFileSize="99310" AwbId="6" LastLoadSrcFileTimeStamp="2014/07/02 22:43:12" WaveImageCacheWriteTime="2014/07/02 22:43:12" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_5.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_5.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_5_Enc_44100_2ch_Public_fe74ede64bcaa3526f5776a21666a536.adx" EncodeFileSize="99310" AwbId="7" LastLoadSrcFileTimeStamp="2014/07/02 22:43:20" WaveImageCacheWriteTime="2014/07/02 22:43:20" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_6.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_6.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_6_Enc_44100_2ch_Public_ac6504a3ddd7a622a41f831fe5016967.adx" EncodeFileSize="99310" AwbId="8" LastLoadSrcFileTimeStamp="2014/07/02 22:43:30" WaveImageCacheWriteTime="2014/07/02 22:43:30" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_7.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_7.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_7_Enc_44100_2ch_Public_d8b0600bf15fd16f5a7d2c6de8158220.adx" EncodeFileSize="99310" AwbId="9" LastLoadSrcFileTimeStamp="2014/07/02 22:43:38" WaveImageCacheWriteTime="2014/07/02 22:43:38" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_0.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_0.wav" SourceFileSize="354636" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_0_Enc_44100_2ch_Public_156c93cedbd5bc7652aa4b5dee3f2d7c.adx" EncodeFileSize="99310" AwbId="2" LastLoadSrcFileTimeStamp="2014/07/02 22:42:30" WaveImageCacheWriteTime="2014/07/02 22:42:30" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_1.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_1.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_1_Enc_44100_2ch_Public_43354ffb42603be813bcb09803f19826.adx" EncodeFileSize="99310" AwbId="3" LastLoadSrcFileTimeStamp="2014/07/02 22:42:40" WaveImageCacheWriteTime="2014/07/02 22:42:40" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_2.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_2.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_2_Enc_44100_2ch_Public_50f034e1b9ef809e2a8f1f94d34dea11.adx" EncodeFileSize="99310" AwbId="4" LastLoadSrcFileTimeStamp="2014/07/02 22:42:52" WaveImageCacheWriteTime="2014/07/02 22:42:52" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+            <Orca OrcaName="vanish_3.wav" SrcFilePath="C:/Users/giginet/Documents/CriAtomCraft/Materials/vanish_3.wav" SourceFileSize="354638" Channels="2" SamplingRate="44100" SampleFrames="88200" EncodeFilePath="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/_vanish_3_Enc_44100_2ch_Public_9683c393dfc5981dc7086ab3c7f77c1f.adx" EncodeFileSize="99310" AwbId="5" LastLoadSrcFileTimeStamp="2014/07/02 22:43:04" WaveImageCacheWriteTime="2014/07/02 22:43:04" ResamplingRate="44100" ReloopEnd="88200" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoWaveform" />
+          </Orca>
+          <Orca OrcaName="リファレンス" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoReferenceFolder">
+            <Orca OrcaName="AISAC" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoReferenceAisacFolder" />
+          </Orca>
+          <Orca OrcaName="キューシートフォルダ" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSheetFolder">
+            <Orca OrcaName="main" OoUniqId="8b493d1a-e2ba-4352-9c42-3a6ce02273c7" AcbOutputDirectory="C:/Users/giginet/Documents/CriAtomCraft/" AwbOutputDirectory="C:/Users/giginet/Documents/CriAtomCraft/KawazCrash_Cache/Public/main/main.awbTmp" AcfMd5hash="WmriR2mOgFcnHweiHWoWvA==" LastOutputCueSheetSize="4239968" CueSheetPaddingSize="2048" Expand="True" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSheet">
+              <Orca OrcaName="bgm" CueID="0" SynthType="SynthPolyphonic" DisplayUnit="Frame5994" BusSend1="0" BusSend2="0" BusSend3="0" BusSend4="0" BusSend5="0" BusSend6="0" BusSend7="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                <Orca OrcaName="bgm" SynthType="Track" ObjectColor="200, 30, 100, 180" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="intro.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/intro.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                  <Orca OrcaName="loop.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/loop.wav" SynthType="Waveform" DelayTimeMS="15000" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Marker" EventStartTime="15000" EventEndTime="69374" LoopCount="3" InfinityLoopFlag="True" EventEnableFlag="True" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoEventLoop" />
+              </Orca>
+              <Orca OrcaName="vanish" CueID="1" SynthType="SynthSwitch" DisplayUnit="Frame5994" SwitchVariable="/CRI Atom Craft/KawazCrash/全体設定/ゲーム変数/ChainCount" BusSend1="0" BusSend2="0" BusSend3="0" BusSend4="0" BusSend5="0" BusSend6="0" BusSend7="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                <Orca OrcaName="Track_vanish_0" SynthType="Track" ObjectColor="200, 40, 120, 200" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_0.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_0.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_1" SynthType="Track" ObjectColor="200, 30, 100, 180" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_1.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_1.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_2" SynthType="Track" ObjectColor="200, 20, 80, 160" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_2.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_2.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_3" SynthType="Track" ObjectColor="200, 10, 60, 140" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_3.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_3.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_4" SynthType="Track" ObjectColor="200, 30, 100, 180" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_4.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_4.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_5" SynthType="Track" ObjectColor="200, 20, 80, 160" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_5.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_5.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_6" SynthType="Track" ObjectColor="200, 10, 60, 140" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_6.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_6.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+                <Orca OrcaName="Track_vanish_7" SynthType="Track" ObjectColor="200, 0, 40, 120" SwitchRange="0.125" Pan3dSendCenter="0" Pan3dSendLFE="0" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth">
+                  <Orca OrcaName="vanish_7.wav" LinkWaveform="/CRI Atom Craft/KawazCrash/ユーザ/マテリアルルートフォルダ/vanish_7.wav" SynthType="Waveform" OrcaType="CriMw.CriAtomCraft.AcCore.AcOoCueSynth" />
+                </Orca>
+              </Orca>
+            </Orca>
+          </Orca>
+        </Orca>
+      </Orca>
+    </Orca>
+  </OrcaTree>
+</OrcaTrees>
+<!-- Copyright (c) CRI Middleware Co.,LTD. -->
+<!-- end of document -->
