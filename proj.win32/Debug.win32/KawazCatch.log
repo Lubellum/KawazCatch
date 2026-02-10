@@ -1,32 +1,10 @@
 ﻿  AppDelegate.cpp
-  HelloWorldScene.cpp
-  main.cpp
-C:\Project\GitHub\KawazCatch\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
-  (ソース ファイル 'main.cpp' をコンパイルしています)
-  
 C:\Project\GitHub\KawazCatch\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
   (ソース ファイル '../Classes/AppDelegate.cpp' をコンパイルしています)
-  
-C:\Project\GitHub\KawazCatch\cocos2d\cocos\base\ccUTF8.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
-  (ソース ファイル '../Classes/HelloWorldScene.cpp' をコンパイルしています)
-  
-C:\Project\GitHub\KawazCatch\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
-  (ソース ファイル 'main.cpp' をコンパイルしています)
   
 C:\Project\GitHub\KawazCatch\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
   (ソース ファイル '../Classes/AppDelegate.cpp' をコンパイルしています)
   
-C:\Project\GitHub\KawazCatch\cocos2d\cocos\platform\CCSAXParser.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
-  (ソース ファイル '../Classes/HelloWorldScene.cpp' をコンパイルしています)
-  
-AppDelegate.obj : warning LNK4075: /EDITANDCONTINUE は /SAFESEH の指定によって無視されます。
-     ライブラリ C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\KawazCatch.lib とオブジェクト C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\KawazCatch.exp を作成中
   KawazCatch.vcxproj -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\KawazCatch.exe
   カスタム ビルド ステップを実行しています。
-  C:\Project\GitHub\KawazCatch\Resources\CloseNormal.png -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\CloseNormal.png
-  C:\Project\GitHub\KawazCatch\Resources\CloseSelected.png -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\CloseSelected.png
-  C:\Project\GitHub\KawazCatch\Resources\HelloWorld.png -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\HelloWorld.png
-  C:\Project\GitHub\KawazCatch\Resources\fonts\arial.ttf -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\fonts\arial.ttf
-  C:\Project\GitHub\KawazCatch\Resources\fonts\Marker Felt.ttf -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\fonts\Marker Felt.ttf
-  C:\Project\GitHub\KawazCatch\Resources\res\.gitkeep -> C:\Project\GitHub\KawazCatch\proj.win32\Debug.win32\Resources\res\.gitkeep
-  6 個のファイルをコピーしました
+  0 個のファイルをコピーしました

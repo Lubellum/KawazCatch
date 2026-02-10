@@ -1,5 +1,5 @@
-#ifndef  _APP_DELEGATE_H_
-#define  _APP_DELEGATE_H_
+#ifndef  APPDELEGATE_H
+#define  APPDELEGATE_H
 
 #include "cocos2d.h"
 
@@ -36,5 +36,5 @@ public:
     virtual void applicationWillEnterForeground();
 };
 
-#endif // _APP_DELEGATE_H_
+#endif // APPDELEGATE_H
 

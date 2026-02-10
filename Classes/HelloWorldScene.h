@@ -1,5 +1,5 @@
-#ifndef __HELLOWORLD_SCENE_H__
-#define __HELLOWORLD_SCENE_H__
+#ifndef HELLOWORLDSCENE_H
+#define HELLOWORLDSCENE_H
 
 #include "cocos2d.h"
 
@@ -17,4 +17,4 @@ public:
     CREATE_FUNC(HelloWorld);
 };
 
-#endif // __HELLOWORLD_SCENE_H__
+#endif // HELLOWORLDSCENE_H
