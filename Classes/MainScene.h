@@ -13,7 +13,6 @@ public:
     virtual ~CMainScene();
     
     virtual bool init() override;
-    
 };
 
 #endif // MAINSCENE_H
